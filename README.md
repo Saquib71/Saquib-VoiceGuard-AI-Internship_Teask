@@ -1,9 +1,10 @@
 # VoiceGuardAI – Dockerized Inference API
 
-#Overview
+##Overview
 VoiceGuard AI is a Dockerized FastAPI service for detecting deepfake voices. This project was built as part of an AI/DevOps internship task. It allows users to quickly deploy a voice authentication and deepfake detection API without setting up complex environments.
 
-#Features
+##Features
+
 FastAPI-based REST API
 
 Dockerized for easy deployment
@@ -14,7 +15,7 @@ Lightweight and easy to extend
 
 Designed for internship/hackathon projects
 
-#Repository Structure
+##Repository Structure
 VoiceGuard-AI/
 │
 ├── app/                  # Application source code
